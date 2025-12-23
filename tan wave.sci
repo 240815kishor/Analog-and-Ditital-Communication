@@ -1,0 +1,13 @@
+clc;
+clear;
+close;
+A = 7e10;
+f = 1e3;
+fs = 1e5;
+t = 0:1/fs:5/f;
+x = A * tan(2 * %pi * f * t);
+plot(t, x);
+xlabel('Time(seconds)');
+ylabel('Amplittude');
+title('tan wave');
+xgrid();
